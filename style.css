@@ -1,0 +1,108 @@
+*{
+    padding: 0px;
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+.container{
+    height: 120px;
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+a{
+    text-decoration: none;
+}
+.list ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    
+}
+
+img{
+    height: 120px;
+    width: 120px;
+}
+button{
+background-color: lightsalmon;
+color: white;
+border: none;
+margin-right: 30px;
+
+}
+.sigma{
+    background-image: url(./Desktop-Wallpapers-Featured.jpg);
+    height:600px;
+    width: 100%;
+}
+.card1{
+    height: 1500px;
+    width: 100%;
+    /* background-color: aqua; */
+    border: 2px solid black;
+    background-image: url(./Desktop-Wallpapers-Featured.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+}
+button{
+    height: 35px;
+    width: 120px;
+    background-color: orangered;
+    color: white;
+    font-size: 20px;
+    margin-top: 5px;
+    border: none;
+    position: relative;
+    right: 10px;
+
+}
+h1{
+    margin-top: 350px;
+    margin-left: 80px;
+    color: white;
+    font-size: 50px;
+}
+p{
+    margin-left: 85px;
+    margin-top: 20px;
+    color: white;
+    line-height: 30px;
+    font-size: 20px;
+    word-spacing: 5px;
+}  
+.card3{
+    margin-top: -350px;
+    height: 500px;
+    width: 400px;
+    background-color: black;
+    color: white;
+    float: right;
+    margin-right: 180px;
+}
+.info{
+    border: none;
+    border-bottom: 2px solid orange;
+    color: white;
+    background-color: black;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-left: 40px;
+}
+h4{
+    text-align: center;
+    color: white;font-family: 'Times New Roman', Times, serif;
+}
+h6{
+    text-align: center;
+    color: white;
+    font-size: 16px;
+}
